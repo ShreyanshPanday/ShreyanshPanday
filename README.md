@@ -26,7 +26,7 @@
 
 ### 🚀 Featured Projects
 
-- 📱 [LifeUpGrade](https://github.com/ShreyanshPanday/LifeUpGrade) — Offline-first Atomic Habits life OS (PWA + Android APK) with customizable tiles, forgiving Habit Strength %, Habit Scorecard (+/=/−), Rest Days, and geofenced reminders.
+- 📱 **[LifeUpGrade](https://github.com/ShreyanshPanday/LifeUpGrade)** — Offline-first Atomic Habits life OS (PWA + Android APK) with customizable tiles, forgiving Habit Strength %, Habit Scorecard (+/=/−), Rest Days, and geofenced reminders.
 - 🏎️ **[ApexF1 Telemetry Studio](https://github.com/ShreyanshPanday/apexf1-telemetry-studio)** — Interactive Formula 1 telemetry comparison and lap analysis tool powered by FastF1 & OpenF1.
 - 🧠 **[DSA in C++, Java & Python](https://github.com/ShreyanshPanday/DSA-in-Cpp-Java-Python)** — Multi-language Data Structures & Algorithms solutions synced from LeetCode & Striver's A2Z sheet.
 - 💊 **[Medical Store Management System](https://github.com/ShreyanshPanday/medical-store-management-system)** — Inventory, billing, and stock tracking system built for streamlined pharmacy workflows.
